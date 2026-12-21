@@ -102,6 +102,10 @@ Issue #37 and PR #38 record the post-#35 canonical project baseline without crea
 
 This separation prevents a self-referential baseline: the baseline record describes a commit that was already canonical and fully validated before the record was authored. The runtime choice continues to be governed by TOS-DEC-021; the project-baseline record is evidence/reconciliation state, not a new architectural decision.
 
+## December 21 proposed scoped project-control admission review
+
+The issue #73 candidate adds a read-only, human-assisted `tos admission inspect|gate` JSON result bound to an exact packet and independently reviewed owner grant. It does not add general work selection, execute-next, engine adoption, a phase release, promotion, or a runtime grant. F-03 and the general F-04 and F-09 limitations remain. This describes the candidate's scope, not an actual admission or proof of deployment. Version 2 rejects conflicting manifest/native project identity or phase, release and runtime flags, inconsistent boot/intake module dispositions, autonomous roles and extra authority fields; migrating a prior packet requires a new exact digest and review. No additional runtime or authority capability is established.
+
 ## November 20 manifest capability review
 
 The CLI now accepts one human-triggered work order through `tos execute manifest`. F-03 still applies to `tos execute next`, which the CLI rejects. F-04 still applies to the general CLI surface. The new command emits a JSON result and stores its own job state outside the source repository. The local Linux and Git implementation leaves the F-09 portability limitation in place.

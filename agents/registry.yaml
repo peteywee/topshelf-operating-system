@@ -20,9 +20,11 @@ agents:
     may_not_audit_own_authorship: true
   - id: truth-steward
     name: Truth Steward
-    status: planned
-    execution: unavailable
+    status: specified
+    execution: human_assisted
     earliest_batch: TOS-0.2
+    specification: agents/truth-steward.agent.yaml
+    skill: skills/truth-steward.skill.md
   - id: requirements-steward
     name: Requirements Steward
     status: planned
@@ -30,9 +32,11 @@ agents:
     earliest_batch: TOS-0.2
   - id: evidence-steward
     name: Evidence Steward
-    status: planned
-    execution: unavailable
+    status: specified
+    execution: human_assisted
     earliest_batch: TOS-0.3
+    specification: agents/evidence-steward/agent.yaml
+    skill: skills/evidence-steward/SKILL.md
   - id: security-privacy-steward
     name: Security and Privacy Steward
     status: planned
@@ -40,9 +44,11 @@ agents:
     earliest_batch: TOS-0.3
   - id: release-promotion-steward
     name: Release and Promotion Steward
-    status: planned
-    execution: unavailable
+    status: specified
+    execution: human_assisted
     earliest_batch: TOS-0.4
+    specification: agents/release-promotion-steward/agent.yaml
+    skill: skills/release-promotion-steward/SKILL.md
   - id: knowledge-steward
     name: Knowledge Steward
     status: planned

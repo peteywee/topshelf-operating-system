@@ -15,9 +15,15 @@
     "./authorization": {
       "types": "./dist/authorization.d.ts",
       "import": "./dist/authorization.js"
+    },
+    "./project-admission": {
+      "types": "./dist/project-admission.d.ts",
+      "import": "./dist/project-admission.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
