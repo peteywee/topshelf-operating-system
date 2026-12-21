@@ -93,3 +93,29 @@ decisions:
       - package.json
       - .github/workflows/ci.yml
       - https://github.com/peteywee/topshelf-operating-system/pull/34
+  - id: TOS-DEC-022
+    title: Standing independent local verification alternative to unavailable hosted CI
+    status: approved
+    authority: Patrick Craven
+    decided_on: "2026-12-21"
+    decision: >-
+      While the owner declares hosted Actions/CI unavailable or directs that it remain
+      unused, the owner expressly approves the standing governed local-verification
+      alternative for TOS and owner-authorized TOS-governed repositories. Authorized
+      merge work that satisfies every applicable acceptance gate may proceed without
+      repeating approval solely for substituting independent local verification
+      for unavailable hosted CI. This is not permission to bypass any actual
+      repository-required check or protection, or to enlarge the authorized scope.
+    rationale: Owner standing approval recorded 2026-12-21T12:41:15Z; the previously reviewed local workflow alternative was used for PR 74 because hosted CI was unavailable.
+    consequences:
+      - Freeze exact repository, base, candidate head/tree and allowed scope; obtain a distinct independent read-only reviewer and record exact-head PASS, limitations and UTC verification timestamps.
+      - Execute all applicable checked-in workflow commands with pinned toolchain, fixtures and dependencies; execute real native, positive, negative, regression and recovery checks applicable to the change. Preserve evidence, do not claim synthetic checks prove real grants or deployment.
+      - Require exact-head PR, applicable repository controls, resolved review threads, no failed, missing, stale, conflicting or unknown mandatory criterion, and ancestry-preserving merge when an audit anchor depends on history.
+      - Record hosted CI as NOT RUN/UNAVAILABLE, not PASS. Do not dispatch Actions, incur spend, forge statuses, change workflow/protection settings, or bypass actual required hosted checks. A required hosted check that cannot be satisfied is HOLD.
+      - If base/head, scope, review or evidence changes, stop, reconcile and reverify the affected exact candidate; fail closed on any unresolved failure or permission conflict.
+      - Record UTC-dated owner decision reference, exact verification receipts, merge commit and post-merge authoritative readback/tree/freshness and applicable native checks.
+      - The alternative is standing until owner revocation or owner re-enables hosted CI; never infer a runtime grant, phase release, production promotion, external commitment or new material scope authorization from it.
+    evidence:
+      - https://github.com/peteywee/topshelf-operating-system/issues/75
+      - https://github.com/peteywee/topshelf-operating-system/pull/74
+      - docs/governed/AGENT_WORKFLOW_ASSURANCE.md
