@@ -7,6 +7,7 @@ import {
   TOS_RUNTIME_VERSION,
   TOS_SHORT_NAME,
 } from "@topshelf-os/shared";
+import { runAdmission } from "./admission.js";
 import { runBoot } from "./boot.js";
 import { resolveArguments } from "./command.js";
 import { runContract } from "./contract.js";
@@ -30,6 +31,8 @@ Usage:
   tos boot show [as-of-date]                      Show the reference-based agent boot packet
   tos boot validate [as-of-date]                  Validate boot authority and planning readiness
   tos boot ready <requirement-id>                   Check planning readiness for one requirement
+  tos admission inspect <canonical-tos-directory>  Validate isolated project-control packet (no grant)
+  tos admission gate <canonical-tos-directory>     Check owner-private exact-packet admission grant
   tos contract list                               List registered contract templates
   tos contract show <id>                          Show one contract template
   tos contract validate                           Validate the complete contract catalog
@@ -130,6 +133,9 @@ async function main(): Promise<void> {
       return;
     case "boot":
       await runBoot(args.slice(1));
+      return;
+    case "admission":
+      await runAdmission(args.slice(1));
       return;
     case "contract":
       await runContract(args.slice(1));

@@ -35,7 +35,7 @@ Reuse [agent registry](../../agents/registry.yaml) and [pre-engine roster](../ar
 | Integration Steward / integration-steward | Interface/adaptor mappings and failure modes; no unapproved provider or deployment. |
 | Project software implementer / temporary specialist | Project function, not canonical role ID; isolate small changes, return exact diff and tests. |
 
-The pinned registry declares its agent engine not implemented and role inventory must be reconciled with the pre-engine roster before activation. Logical project assignments do not change those records.
+The registry declares its agent engine not implemented. The five specified roles have human-assisted execution metadata; the remaining five are unavailable. The registry is reconciled with the pre-engine roster for specification status only. Logical project assignments neither grant authority nor activate any role. Recheck actual authorization before each use.
 
 ## Tool library and authority
 

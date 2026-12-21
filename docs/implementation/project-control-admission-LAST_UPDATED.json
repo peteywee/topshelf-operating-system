@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "last_updated_at": "2026-12-21T12:20:22Z",
+  "status": "review_candidate",
+  "source_review_commit": "ac5823645d1e660b5114cce6954bffbe257afef3",
+  "previous_local_final_commit": "b65efbacb4b390568ea389ada0e38ff646de397d",
+  "date_stamp_policy": "UTC ISO 8601; new and updated files require explicit last_updated_at or dated index entry, including exact file SHA-256 and verification timestamp. Preserve reviewed content; do not infer approval from date. Registry-only anchor update is recorded in the final Git commit.",
+  "files": [
+    {
+      "path": "agents/registry.yaml",
+      "sha256": "73672c2f6adb8762a25941e1063abffa12548372129344d86347f1262672e91f",
+      "last_updated_at": "2026-12-21T08:01:29Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "docs/governed/AGENT_WORKFLOW_ASSURANCE.md",
+      "sha256": "ce27e5c0144eb70c6b3d9384e3e8215a84be92683209a3b0a56467a5d6c88731",
+      "last_updated_at": "2026-12-21T08:01:29Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "docs/governed/claude-2026-09-01-audit-disposition.md",
+      "sha256": "ec7cd6a5eb9d5f0fa22e7d9acd9b0f2995460221cd4948c024f52022a80a8edd",
+      "last_updated_at": "2026-12-21T12:05:38Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "docs/implementation/project-control-admission.md",
+      "sha256": "95b6f4c2ab78e5c5749999a98d3e37b3a8b7f00e6247f3aaf7b2a6f63a439b01",
+      "last_updated_at": "2026-12-21T12:05:38Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "packages/cli/src/admission.ts",
+      "sha256": "522af3f9981182812bed6bf3edebf8ac5ee5b6ab6ac50f93ee9fdf5e61c552a9",
+      "last_updated_at": "2026-12-21T08:01:29Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "packages/cli/src/index.ts",
+      "sha256": "416f0c3d6751a10fad9d97975c2b98a90804eef621c9303f2f0d133c04b11d65",
+      "last_updated_at": "2026-12-21T08:01:29Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "sha256": "9a3c23f7f6d45dcd4648d9d7c61140a7ac2a9ae111794d00095b72e969a556bc",
+      "last_updated_at": "2026-12-21T08:01:29Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "packages/contracts/src/project-admission.test.ts",
+      "sha256": "022d9d84ce69e28392c43405fce712253cc94495ae2a0bf499b3ce3932147699",
+      "last_updated_at": "2026-12-21T12:05:38Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    },
+    {
+      "path": "packages/contracts/src/project-admission.ts",
+      "sha256": "c26af8e5d1e2d857a955a95ace44f9895e3a5094c35ab46d5db28a985832269d",
+      "last_updated_at": "2026-12-21T12:05:38Z",
+      "last_verified_at": "2026-12-21T12:20:22Z"
+    }
+  ]
+}
