@@ -24,7 +24,7 @@
       "path": "docs/governed/claude-2026-09-01-audit-disposition.md",
       "class": "audit",
       "claims_truth_state": "verified",
-      "verified_at_commit": "68dbebdbf6c1c7c2b529202b7c17bccf0bd2f92c",
+      "verified_at_commit": "1b8638b1e73a684029f2a6f7596afc7f1a9764b9",
       "depends_on": [
         "README.md",
         "package.json",
