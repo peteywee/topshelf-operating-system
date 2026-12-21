@@ -1,0 +1,23 @@
+{
+  "last_updated_at": "2026-12-21T12:42:16Z",
+  "authority": "TOS-DEC-022",
+  "issue": 75,
+  "base": "4f0c5abe177ccc9eab1f5bcd44fa14dab0fb8ba5",
+  "files": [
+    {
+      "path": ".tos/decisions.yaml",
+      "sha256": "7a03d2328ce20244532f694b1b263c8a0d6b292ca74dfdaaedc147ff5085c586",
+      "last_updated_at": "2026-12-21T12:42:16Z"
+    },
+    {
+      "path": "docs/governed/AGENT_WORKFLOW_ASSURANCE.md",
+      "sha256": "39ce55f8d60341b8c418ec77a6b849993d2baf4377bd794589c31085ccc1b09c",
+      "last_updated_at": "2026-12-21T12:42:16Z"
+    },
+    {
+      "path": "docs/governed/claude-2026-09-01-audit-disposition.md",
+      "sha256": "39caa65ab1548142d34e409a1862b3db3aaacb582ddb8fb2e8c9e8f049d0d85f",
+      "last_updated_at": "2026-12-21T12:42:16Z"
+    }
+  ]
+}

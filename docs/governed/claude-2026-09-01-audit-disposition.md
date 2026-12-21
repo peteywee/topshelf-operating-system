@@ -102,6 +102,10 @@ Issue #37 and PR #38 record the post-#35 canonical project baseline without crea
 
 This separation prevents a self-referential baseline: the baseline record describes a commit that was already canonical and fully validated before the record was authored. The runtime choice continues to be governed by TOS-DEC-021; the project-baseline record is evidence/reconciliation state, not a new architectural decision.
 
+## December 21 standing local-verification alternative
+
+Last updated: 2026-12-21T12:41:15Z (UTC). Owner-approved TOS-DEC-022 records the standing scoped alternative to unavailable hosted CI. It does not establish hosted execution, agent-engine adoption, new runtime authority, portability, or a general output contract. Required repository controls and independent exact-version evidence remain mandatory; a missing actual required check remains HOLD. Prior audit limitations F-03, general F-04 and F-09 are unchanged. The separate proposal remains human-assisted; this decision does not activate planned roles.
+
 ## December 21 proposed scoped project-control admission review
 
 The issue #73 candidate adds a read-only, human-assisted `tos admission inspect|gate` JSON result bound to an exact packet and independently reviewed owner grant. It does not add general work selection, execute-next, engine adoption, a phase release, promotion, or a runtime grant. F-03 and the general F-04 and F-09 limitations remain. This describes the candidate's scope, not an actual admission or proof of deployment. Version 2 rejects conflicting manifest/native project identity or phase, release and runtime flags, inconsistent boot/intake module dispositions, autonomous roles and extra authority fields; migrating a prior packet requires a new exact digest and review. No additional runtime or authority capability is established.

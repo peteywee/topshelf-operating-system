@@ -142,6 +142,20 @@ The fixture asserts 57 reference cases and detects 28 deliberately weakened vari
 
 Git history and review may continue on an approved isolated draft branch; a billing or service block does not lower acceptance, authorize spending, or make missing Actions checks PASS. Before a candidate is pushed with a CI-skip instruction, independently verify the exact proposed change and execute the applicable checked-in CI commands against the complete pinned repository and required historical fixtures, with the specified runtime, dependencies, and required environment capabilities. Record each command, result and exact revision; map any environmental differences or unavailable steps to BLOCKED/UNKNOWN. Targeted reference tests alone are not equivalent to the repository's CI. Never forge checks, remove required checks, change workflow/protection settings, or represent skipped checks as passing. If required local equivalence or independent review is unavailable, hold publication under the approved policy. Keep the PR draft and promotion blocked until exact-head required hosted checks and owner authority are satisfied, or a separate governed alternative is expressly approved.
 
+### Standing owner-approved alternative — 2026-12-21
+
+Last updated: 2026-12-21T12:41:15Z (UTC). Canonical authority: **TOS-DEC-022**, [issue #75](https://github.com/peteywee/topshelf-operating-system/issues/75). The owner expressly approved the local-only alternative while hosted CI is unavailable or the owner directs that it remain unused. Agents must not repeatedly request authorization for this substitution alone. Proceed on an already-authorized merge scope only after all gates below pass:
+
+1. Freeze exact repository, base, candidate head/tree and scope; capture UTC-dated work order and reviewer identity.
+2. Run the complete applicable checked-in CI command set locally on the pinned toolchain, dependencies and historical fixtures. Run relevant native positive, negative, regression and recovery checks. Record exact command, version, environment, result and limitations; no missing required tests.
+3. Independent read-only reviewer verifies exact-head evidence, scope, security/authority boundaries, and applicable audit freshness. Changed candidate, stale evidence, conflict or any mandatory FAIL/BLOCKED/UNKNOWN returns HOLD.
+4. Verify exact PR head/base, branch/ruleset controls and review-thread resolution; preserve audit-anchor ancestry. A real required hosted status that cannot be satisfied is HOLD. Never bypass or change protections, fabricate status or call skipped checks PASS.
+5. Merge only the approved work when all above pass; use UTC-dated merge receipt, authoritative main readback, tree/ancestry/freshness and applicable native post-merge verification. Fix and reverify one failure at a time.
+6. Report hosted CI as NOT RUN/UNAVAILABLE; do not dispatch Actions or incur spend. The rule remains in force until the owner revokes it or explicitly re-enables hosted CI. Recheck actual repository controls per PR, not owner approval for the already-authorized alternative.
+7. Standing merge alternative is not a native project-admission grant, runtime authorization, product phase release, production deployment, external commitment, or authority to enlarge work scope. Stricter applicable repository/governance requirements prevail.
+
+This applies to TOS and owner-authorized TOS-governed repositories. A new material scope or reserved action still requires its normal authority; a merge within an authorized scope does not require another approval merely because hosted CI is unavailable.
+
 ## Closure and future work
 
 - Freeze exact candidate and independent evidence; no claims of canonical readiness until native review and promotion succeed.
