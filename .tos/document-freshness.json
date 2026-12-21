@@ -60,6 +60,22 @@
         "skills/batch-verify-activate/SKILL.md",
         "skills/README.md"
       ]
+    },
+    {
+      "doc_id": "TOS-DOC-GOV-AGENT-ASSURANCE-0001",
+      "path": "docs/governed/AGENT_WORKFLOW_ASSURANCE.md",
+      "class": "governance",
+      "claims_truth_state": "proposed",
+      "depends_on": [
+        "scripts/agent-workflow-assurance-reference.mjs",
+        "docs/governed/BATCH_VERIFY_ACTIVATE_WORKFLOW.md",
+        "agents/registry.yaml",
+        "docs/architecture/pre-engine-agent-roster.md",
+        "schemas/evidence.schema.json",
+        "schemas/agent-work-order.schema.json",
+        "schemas/task.schema.json",
+        "registers/contract-register.csv"
+      ]
     }
   ]
 }
